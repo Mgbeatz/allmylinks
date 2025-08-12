@@ -1,0 +1,13 @@
+{
+    "name": "Your Name",
+    "bio": "Welcome to my personal links page! 🌟",
+    "links": [
+        { "icon": "fab fa-youtube", "text": "YouTube", "url": "https://youtube.com" },
+        { "icon": "fab fa-instagram", "text": "Instagram", "url": "https://instagram.com" },
+        { "icon": "fab fa-twitter", "text": "Twitter", "url": "https://twitter.com" },
+        { "icon": "fas fa-envelope", "text": "Email Me", "url": "mailto:you@email.com" },
+        { "icon": "fab fa-tiktok", "text": "TikTok", "url": "https://tiktok.com/@yourusername" }
+
+
+    ]
+}
